@@ -186,6 +186,7 @@ based on light & dark themes */
 
 .markdown p {
   @apply my-4;
+  white-space: pre-wrap;
 }
 
 .markdown ul {
